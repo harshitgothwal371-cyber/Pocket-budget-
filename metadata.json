@@ -1,0 +1,6 @@
+{
+  "name": "PocketBudget",
+  "description": "A hyper-minimalist, zero-clutter expense tracker with visual progress bars and quick-tap category buttons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
